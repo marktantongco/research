@@ -1,0 +1,6 @@
+# upstream clones, re-clonable
+antigravity/phase4_deep_dive/repos/
+claude-code-free/phase4/repos/
+# 317M unpruned; *_pruned.jsonl kept
+*.jsonl
+!*_pruned.jsonl

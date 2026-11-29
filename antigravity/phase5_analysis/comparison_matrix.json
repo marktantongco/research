@@ -1,0 +1,92 @@
+{
+  "repos": [
+    "CLIProxyAPI",
+    "OmniRoute",
+    "headroom"
+  ],
+  "dimensions": {
+    "primary_language": {
+      "CLIProxyAPI": "Go",
+      "OmniRoute": "Markdown",
+      "headroom": "Python"
+    },
+    "total_loc": {
+      "CLIProxyAPI": 980764,
+      "OmniRoute": 7839991,
+      "headroom": 821429
+    },
+    "total_files": {
+      "CLIProxyAPI": 2730,
+      "OmniRoute": 30659,
+      "headroom": 2908
+    },
+    "stars": {
+      "CLIProxyAPI": 59010,
+      "OmniRoute": 88837,
+      "headroom": 80143
+    },
+    "ml_framework": {
+      "CLIProxyAPI": [],
+      "OmniRoute": [],
+      "headroom": [
+        "huggingface",
+        "onnx",
+        "pytorch"
+      ]
+    },
+    "has_tests": {
+      "CLIProxyAPI": true,
+      "OmniRoute": true,
+      "headroom": true
+    },
+    "has_docker": {
+      "CLIProxyAPI": true,
+      "OmniRoute": true,
+      "headroom": true
+    },
+    "license": {
+      "CLIProxyAPI": "MIT",
+      "OmniRoute": "MIT",
+      "headroom": "Apache-2.0"
+    },
+    "entry_points": {
+      "CLIProxyAPI": [
+        ".github/scripts/refresh-model-catalogs.sh",
+        "Dockerfile",
+        "docker-build.sh",
+        "examples/plugin/Makefile",
+        "examples/plugin/scripts/generate_examples.py"
+      ],
+      "OmniRoute": [
+        ".husky/commit-msg",
+        ".husky/pre-commit",
+        ".husky/pre-push",
+        "Dockerfile",
+        "Makefile",
+        "bin/antigravity-bridge.mjs",
+        "bin/chatgpt-web-codex-mcp.mjs",
+        "bin/cli/launch/core/reaper.mjs",
+        "bin/cli/scripts/generate-locales.mjs",
+        "bin/cold-start-bench.sh"
+      ],
+      "headroom": [
+        ".devcontainer/Dockerfile",
+        ".devcontainer/post-create.sh",
+        ".github/actions/release-slack-notification/build_payload.py",
+        ".github/scripts/pr-health-labels.py",
+        "Dockerfile",
+        "Makefile",
+        "benchmarks/adversarial_ccr_tests.py",
+        "benchmarks/agent_cost_benchmark.py",
+        "benchmarks/bench_latency.py",
+        "benchmarks/cache_bust_trace_report.py"
+      ]
+    },
+    "config_format": {
+      "CLIProxyAPI": "toml",
+      "OmniRoute": "json",
+      "headroom": "toml"
+    }
+  },
+  "dependency_overlap": []
+}

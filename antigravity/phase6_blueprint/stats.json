@@ -1,0 +1,46 @@
+{
+  "total_discovered": 283,
+  "total_filtered": 44,
+  "total_analyzed": 3,
+  "num_sources": 1,
+  "sources": {
+    "unknown": 283
+  },
+  "languages": {
+    "Unknown": 283
+  },
+  "stars": {
+    "min": 0,
+    "max": 469467,
+    "median": 7069,
+    "mean": 24173.2,
+    "p25": 1189,
+    "p75": 30785
+  },
+  "activity": {
+    "last_90d": 0,
+    "last_year": 0,
+    "older": 283
+  },
+  "score_buckets": {
+    "0.0-0.2": 283,
+    "0.2-0.4": 0,
+    "0.4-0.6": 0,
+    "0.6-0.8": 0,
+    "0.8-1.0": 0
+  },
+  "ml_frameworks": {
+    "PyTorch": 1
+  },
+  "licenses": {
+    "MIT": 143,
+    "Apache-2.0": 81,
+    "NOASSERTION": 33,
+    "AGPL-3.0": 9,
+    "none": 7,
+    "GPL-3.0": 6,
+    "BSD-3-Clause": 2,
+    "LGPL-3.0": 1,
+    "CC0-1.0": 1
+  }
+}
